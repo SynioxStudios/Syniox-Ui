@@ -6,7 +6,7 @@ local a = {
     toggle_key = Enum.KeyCode.RightShift,
     can_resize = true,
     -- ARKA PLAN RESMİ AYARLARI (İstediğin Roblox Asset ID'yi yazabilirsin)
-    bg_image = "rbxassetid://13533451120", -- Örnek arka plan resmi ID'si (Burayı kendi resminle değiştir)
+    bg_image = "rbxassetid://108031341059473", -- Örnek arka plan resmi ID'si (Burayı kendi resminle değiştir)
     bg_image_transparency = 0.25 -- 0 = Tam görünür, 1 = Tamamen görünmez (Yazıların okunması için 0.2 - 0.5 arası önerilir)
 }
 do
