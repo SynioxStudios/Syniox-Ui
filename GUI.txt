@@ -988,7 +988,7 @@ function bd:AddWindow(bi, bj)
             end
         end
         -- Syniox Hub image background
-        e.Image = bj.background_image or "rbxassetid://70731328330093"
+        e.Image = bj.background_image or "rbxassetid://119177854266171"
         e.ScaleType = Enum.ScaleType.Crop
         e.ImageColor3 = Color3.new(1, 1, 1)
         e.ImageTransparency = bj.background_transparency
