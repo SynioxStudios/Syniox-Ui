@@ -5,7 +5,7 @@ local a = {
     min_size = Vector2.new(400, 300),
     toggle_key = Enum.KeyCode.RightShift,
     can_resize = true,
-    background_image = "rbxassetid://108031341059473", -- Arka plan
+    background_image = "rbxassetid://86386090937994", -- Arka plan
     background_image_transparency = 0 -- Resmin saydamlığı (0 = Tam görünür, 1 = Görünmez)
 }
 do
